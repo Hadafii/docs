@@ -3,8 +3,18 @@ title: "Cara Setup Geyser"
 ---
 
 <Info>
-  Untuk crossplay Java dan Bedrock, minimal RAM yang dibutuhkan adalah 4 GB. Pastikan RAM mu cukup ya. Karena kalau dibawah 4 GB, bisa menyebabkan Out of Memory (OOM) yang dapat menyebabkan world mu crash.
+  Untuk crossplay Java dan Bedrock, minimal RAM yang dibutuhkan adalah 4 GB.
+  Pastikan RAM mu cukup ya. Karena kalau dibawah 4 GB, bisa menyebabkan Out of
+  Memory (OOM) yang dapat menyebabkan world mu crash.
 </Info>
+
+Langsung lompat ke referensi properti yang kamu butuhkan:
+
+- [Ubah Egg Menjadi Geyser](#ubah-egg)
+- [Error "You need a Java Edition account to play on this server"](#“you-need-a-java-edition-account-to-play-on-this-server”)
+- [Error "Terracota" Pada Bedrock](#error-terracota)
+
+## Ubah Egg
 
 <Steps>
   <Step title="Login ke Panel">
@@ -18,6 +28,7 @@ title: "Cara Setup Geyser"
         className="mx-auto"
       />
     </Frame>
+
   </Step>
   <Step title="Stop Server">
     Klik tombol `Stop` seperti yang ditampilkan oleh nomor 3. Jika sudah di stop, maka server akan `offline` seperti yang ditampilkan oleh nomor 2.
@@ -25,6 +36,7 @@ title: "Cara Setup Geyser"
     <Frame>
       ![Image](/images/general/stop-server.png)
     </Frame>
+
   </Step>
   <Step title="Pilih Minecraft Java">
     Masuk ke tab `Egg Changer` seperti pada nomor 1. Kemudian klik tombol `Browse` seperti pada nomor 2.
@@ -32,6 +44,7 @@ title: "Cara Setup Geyser"
     <Frame>
       ![Image](/images/geyser/choose-egg.png)
     </Frame>
+
   </Step>
   <Step title="Pilih Geyser">
     Cari `Geyser Crossplay` dan klik tombol `Select`
@@ -39,6 +52,7 @@ title: "Cara Setup Geyser"
     <Frame>
       ![Image](/images/geyser/select.png)
     </Frame>
+
   </Step>
   <Step title="Isi Pilihan Berikut">
     <Frame>
@@ -65,7 +79,7 @@ title: "Cara Setup Geyser"
   </Step>
 </Steps>
 
-## **"You need a Java Edition account to play on this server"**
+## "You need a Java Edition account to play on this server"
 
 Hal ini dapat disebkan karena Bedrock player dianggap belum “terautentikasi” karena Geyser belum diset ke mode Floodgate. Berikut adalah solusinya:
 
@@ -81,6 +95,7 @@ Hal ini dapat disebkan karena Bedrock player dianggap belum “terautentikasi”
         className="mx-auto"
       />
     </Frame>
+
   </Step>
   <Step title="Buka file ">
     <Frame>
@@ -97,6 +112,7 @@ Hal ini dapat disebkan karena Bedrock player dianggap belum “terautentikasi”
 
     1. Ubah menjadi `auth-type: floodgate` seperti gambar diatas
     2. Setelahnya klik Save Content
+
   </Step>
   <Step title="Restart Server">
     Setelahnya, pergi ke tab `Console` seperti yang ditunjukkan pada nomor 1. Kemudian klik `Restart` seperti yang ditunjukkan pada nomor 2. Spawn Protection sudah mati.
@@ -108,11 +124,87 @@ Hal ini dapat disebkan karena Bedrock player dianggap belum “terautentikasi”
     <Frame>
       ![Image](/images/general/start.png)
     </Frame>
+
   </Step>
 </Steps>
 
-<Note>
-  Restart server setiap kali ubah **config**
-</Note>
+<Note>Restart server setiap kali ubah **config**</Note>
 
-<iframe src="https://www.youtube.com/embed/HEjdOFR6JS8" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
+<iframe
+  src="https://www.youtube.com/embed/HEjdOFR6JS8"
+  title="YouTube video player"
+  frameborder="0"
+  className="w-full aspect-video rounded-xl"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen
+/>
+
+## Error Terracota
+
+<Steps>
+  <Step title="Login ke Panel">
+    Untuk melakukan ini, kamu perlu login ke panel melalui [https://panel.raehost.com/](https://panel.raehost.com/) Kemudian pilih servermu.
+
+    <Frame>
+      <img
+        src="/images/general/login-panel.png"
+        alt="Image"
+        title="Image"
+        className="mx-auto"
+      />
+    </Frame>
+
+  </Step>
+  <Step title="Pastikan Punya 2 Port">
+  <Tabs>
+    <Tab title="Memiliki Alokasi Lebih Dari 1">
+    Ikuti step ini jika server kamu memiliki alokasi lebih dari 1 port. Hal ini ditandai dengan adanya tombol **"Create Allocation"** seperti yang ditunjukkan pada nomor 2 pada gambar dibawah ini:
+      <Frame>
+        ![images](/images/clients-v2/terracota-1.png)
+      </Frame>
+    Klik tombol **"Create Allocation"** untuk membuat port kedua.
+    </Tab>
+    <Tab title="Alokasi Hanya 1">
+    Jika pada tab Network kamu hanya memiliki 1 alokasi port seperti gambar dibawah ini:
+      <Frame>
+        ![images](/images/clients-v2/terracota-2.png)
+      </Frame>
+
+      Silahkan menghubungi teknisi kami melalui tiket di [web](https://clients.raehost.com/tickets) atau di [discord](https://discord.com/channels/845302933527855155/1370087497387999442) untuk mendapatkan port kedua.
+    </Tab>
+
+  </Tabs>
+  </Step>
+  <Step title="Port Sudah Ada 2">
+      <Frame>
+        ![images](/images/clients-v2/terracota-3.png)
+      </Frame>
+      - Port utama ditandai dengan tombol **"Primary"**, seperti yang ditunjukkan oleh nomor 1. Port ini dapat digunakan oleh **Java** untuk join ke server.
+      - Port kedua (second) ditandai dengan tombol **"Make Primary"**, seperti yang ditunjukkan oleh nomor 2. Port ini dapat digunakan oleh **Bedrock** untuk join ke server.
+  </Step>
+  <Step title="Isi Geyser Port">
+    <Frame>
+        ![images](/images/clients-v2/terracota-4.png)
+      </Frame>
+      1. Masuk ke tab Startup
+      2. Isi Geyser Port dengan Port Kedua (port untuk Bedrock).
+  </Step>
+  <Step title="Update Geyser">
+    Kamu perlu update geyser ke versi terbaru.
+      1. Hapus `geyser-spigot.jar` di folder plugins/
+      2. Download `geyser-spigot.jar` dari https://geysermc.org/download
+      2. Upload `geyser-spigot.jar` yang baru ke folder plugins/
+  </Step>
+  <Step title="Restart Server">
+    Setelahnya, pergi ke tab `Console` seperti yang ditunjukkan pada nomor 1. Kemudian klik `Restart` seperti yang ditunjukkan pada nomor 2. Spawn Protection sudah mati.
+
+    <Frame>
+      ![Image](/images/general/restart.png)
+    </Frame>
+    Tunggu hingga server online kembali, seperti ini:
+    <Frame>
+      ![Image](/images/general/start.png)
+    </Frame>
+
+  </Step>
+</Steps>
