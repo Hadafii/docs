@@ -2,67 +2,78 @@
 title: "Cara Pindah/Migrasi Server"
 ---
 
-<Info>
-  Pastikan server sudah support SFTP atau FTP
-</Info>
+<Info>Pastikan server sudah support SFTP atau FTP</Info>
 
 <Steps>
   <Step title="Buka Server Sebelumnya">
-    Lihat SFTP detail di server yang ingin dipindahkan. 
+    Lihat SFTP detail di server yang ingin dipindahkan.
 
     <Frame>
-      ![Image](/images/migrasi/sftp-detail.png)
+      ![Image](/images/clients-v2/migrasi-1.png)
     </Frame>
 
-    1. Kalau di RaeHost, SFTP details berada di tab `Settings` 
+    1. Kalau di RaeHost, SFTP details berada di menu `Settings` 
     2. Pilih menu `SFTP Access`
     3. Terdapat server address untuk SFTP dari server yang ingin dipindahkan
     4. Terdapat juga username
+
+    - a menunjukkan host SFTP
+    - b menunjukkan port dari host SFTP
+
   </Step>
   <Step title="Masuk ke Server Tujuan Pindah">
     <Frame>
-      ![Image](/images/migrasi/isi-data.png)
+      ![Image](/images/clients-v2/migrasi-2.png)
     </Frame>
 
-    
-    1. Masuk ke tab `Server Importer`
-    2. Pilih protocol yang sudah didapat dari SFTP server sebelumnya
-    3. Isi port dari SFTP server yang sudah di dapat sebelumnya
-    4. Masukkan host server **(Tanpa sftp:// dan port)**
+    1. Masuk ke menu `Server Importer`
+    2. Pilih protocol yang sudah didapat dari SFTP server sebelumnya (SFTP atau FTP)
+    3. Isi port dari SFTP server yang sudah di dapat sebelumnya (ditandai oleh b pada step sebelumnya)
+    4. Masukkan host server (**tanpa sftp:// dan port,** ditandai oleh a pada step sebelumnya)
     5. Masukkan username dari akun SFTP kamu yang sudah di dapat pada server sebelumnya
     6. Masukkan password panel kamu
     7. Tombol `Connect & Browse` untuk menghubungkan server yang ingin dipindahkan ke server tujuan.
+
+    <Info>
+      Jika ingin migrasi dari RaeHost tetapi sebelumnya login menggunakan Google. Kamu bisa setting password nya di https://clients.raehost.com/profile.
+    </Info>
+
   </Step>
   <Step title="Isi Informasi File">
     <Frame>
-      <img
-        src="/images/migrasi/delete-file.png"
-        alt="Image"
-        title="Image"
-        className="mx-auto"
-        style={{ width:"75%" }}
-      />
+      ![Image](/images/clients-v2/migrasi-3.png)
     </Frame>
 
-    1. Pastikan sudah connect 
+    1. Pastikan sudah connect
     2. Nomor 2 berisi pilihan untuk memilih mau file apa aja yang dipindahkan (Jika ingin semua, centang untuk semua file)
-    3. Nomor 3 berisi apakah mau menghapus semua file pada server tujuan (Better aktifkan ini)
-    4. Nomor 4 berisi tombol agar kegiatan import dilakukan.
+    3. Jika tidak ingin semua file yang di migrasi, kamu dapat memilih file apa saja yang ingin kamu pindahkan.
+    4. Nomor 4 berisi apakah mau menghapus semua file pada server tujuan (Better aktifkan ini)
+    5. Nomor 5 berisi tombol agar kegiatan import dilakukan.
+
   </Step>
   <Step title="Konfirmasi Hapus Isi Server">
     Akan muncul konfirmasi, tulis `WIPE` dan klik tombol `Wipe & Import`.
 
     <Frame>
-      ![Image](/images/migrasi/wipe.png)
+      ![Image](/images/clients-v2/migrasi-4.png)
     </Frame>
+
   </Step>
   <Step title="Tunggu Hingga Files Selesai di Transfer">
     Pada tab `Console`, tunggu hingga semua file berpindah.
 
     <Frame>
-      ![Image](/images/migrasi/complete.png)
+      ![Image](/images/clients-v2/migrasi-5.png)
     </Frame>
+
   </Step>
 </Steps>
 
-<iframe src="https://www.youtube.com/embed/suzvPwEinkQ" title="YouTube video player" frameborder="0" className="w-full aspect-video rounded-xl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen />
+<iframe
+  src="https://www.youtube.com/embed/suzvPwEinkQ"
+  title="YouTube video player"
+  frameborder="0"
+  className="w-full aspect-video rounded-xl"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen
+/>
